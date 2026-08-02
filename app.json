@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "GoldenHour",
+    "slug": "GoldenHour",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.preetsingh.goldenhour",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Golden Hour needs your location to find the nearest hospitals in Punjab during an emergency.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Golden Hour needs your location to send SOS alerts and find hospitals in Punjab.",
+        "NSLocationAlwaysUsageDescription": "Golden Hour needs background location to monitor your route during active emergencies."
+      }
+    },
+    "android": {
+      "package": "com.preetsingh.goldenhour",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Golden Hour needs your location to find the nearest hospitals in Punjab during an emergency.",
+          "locationAlwaysPermission": "Golden Hour needs background location during active emergencies.",
+          "locationWhenInUsePermission": "Golden Hour needs your location to find nearby hospitals."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Golden Hour needs camera access to verify your ID, vehicle, and Aadhaar during registration."
+        }
+      ]
+    ]
+  }
+}
